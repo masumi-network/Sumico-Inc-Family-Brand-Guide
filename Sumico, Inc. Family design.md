@@ -856,6 +856,7 @@ Example responses from the current live build:
 | Agent avatars | Open |
 | Graphic language | Follows Section 1.9 |
 | UI/UX rules (layout, elevation, shapes, components) | Locked (Section 3.14) |
+| Content pillars | Working (Section 3.15) |
 
 Do not invent brand colors. Do not treat any current build or demo colors as final. If a placeholder is needed to keep building, use a neutral system default and flag it clearly as temporary in code and comments.
 
@@ -2040,6 +2041,41 @@ What's on it:
 |---|---|
 | No tray on a form | 2 boxes when a dropdown opens |
 | Optional fields get the hairline | Buttons for small choices |
+
+### 3.15 Content pillars (Working)
+
+Every CMO.XYZ social post belongs to 1 of 3 pillars and 1 post type under it. The audience is founders and small businesses who hate marketing, so posts teach first and plug lightly.
+
+| Pillar | Goal | Test for a post | Post types |
+|---|---|---|---|
+| Education | Saves and reach | Would someone bookmark it? | How tos, info cards, definitions, campaign breakdowns |
+| Building CMO.XYZ | Waitlist signups now, sales after launch | Does it show what Cuso does for you? | Solutions, social proof, walkthroughs, questions answered, milestones and updates, founder story |
+| Founder humor | Shares and replies | Would a founder send it to a friend? | Jokes, questions and polls, holiday notes |
+
+**Post types**
+
+| Post type | Pillar | What it is |
+|---|---|---|
+| How tos | Education | One marketing job explained step by step |
+| Info cards | Education | Dense 4:5 cards that explain one idea, including weekly swipe files of fill in the blank lines |
+| Definitions | Education | A marketing or AI term, what it means and how to act on it |
+| Campaign breakdowns | Education | What a known brand did and why it worked |
+| Solutions | Building CMO.XYZ | A problem founders have and how Cuso fixes it |
+| Social proof | Building CMO.XYZ | Real tester quotes, results and screenshots, only with permission |
+| Walkthroughs | Building CMO.XYZ | Cuso doing one job, shown in screenshots for now |
+| Questions answered | Building CMO.XYZ | Common objections and honest comparisons with other ways to do marketing |
+| Milestones and updates | Building CMO.XYZ | Real numbers and product news in 3 short lines |
+| Founder story | Building CMO.XYZ | Why CMO.XYZ exists and what went wrong on the way |
+| Jokes | Founder humor | Founder life and marketing pain, often with Cuso |
+| Questions and polls | Founder humor | A real question founders want to answer |
+| Holiday notes | Founder humor | Short notes on holidays and big days |
+
+**Rules**
+
+- Cuso closes posts as the help for anyone who finds the topic a headache.
+- Never use result numbers without a real customer behind them, and never claim CMO.XYZ replaces a named tool unless it is confirmed.
+- No posts that ask people to comment a word to get something.
+- Copy follows Voice and tone (Section 3.7).
 
 ## 4. Sumico, Inc.
 
